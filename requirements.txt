@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic[email]
+psycopg2-binary
+boto3
+PyJWT[crypto]
+python-dotenv
+requests
+
+# tests
+pytest
+httpx
